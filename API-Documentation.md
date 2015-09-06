@@ -1,16 +1,21 @@
 ## Connecting to a server
 1. Connect to a server on port 74
-2. The server will then send you back a private key in the following format `ID:<key>` 
+2. The server will then send you back a private key in the following format `ID:<private_key>` 
 *example*
  `ID:V5jzcHMYu6`
-3. This key will be used later for modifying the player tied it
+3. This key will be used later for modifying the player tied to it
 
 ## Setting your username
 1. Send the server a request in this format `setUsername:<private_key>:<username>` *example* `setUsername:V5jzcHMYu6:robodylan`
-
+2. This will set the player's username with that private key to the username specified
 
 ## Getting player data
-1.
+1. Send the server the following request `getPlayers:`
+2. The server will send back a list of players split by newlines in the following format `<username>:<level>:<public_key>` *example*
+`robodylan:5:92tlPWHz52`  
+`technocf:12:EVhkc4he3k`  
+`nozzregaming:2:536E7T1zqy`  
+`webfluffy:7:MjGJX5Xz7I` 
 
 ## Attacking a player
 1.
