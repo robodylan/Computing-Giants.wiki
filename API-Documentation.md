@@ -31,5 +31,5 @@
 ## API variables explained
 `<username>` : A personal name for a users public_key  
 `<private_key>` : Used privately between a client and the server for identification  
-`<public_key>` : Used publicly between clients for identification
+`<public_key>` : Used publicly between clients for identification  
 `<level>` : The current security level of the player and the length of there secret key   
