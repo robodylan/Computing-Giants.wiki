@@ -24,7 +24,7 @@
 `webfluffy:7:MjGJX5Xz7I` 
 3. This is used for checking updates on players  
 
-## Attacking a player
+## Setting current opponent
 1. Send the server a request in the following format `attackPlayer:<key>:<opponents_key>`
 
 ## Checking a key
