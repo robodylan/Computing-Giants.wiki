@@ -11,7 +11,7 @@
 
 ## Getting player data
 1. Send the server the following request `getPlayers:`
-2. The server will send back a list of players split by newlines in the following format `<username>:<level>:<public_key>` *example*  
+2. The server will send back a list of players in the following format `<username>:<level>:<public_key>` *example*  
 `robodylan:5:92tlPWHz52`  
 `technocf:12:EVhkc4he3k`  
 `nozzregaming:2:536E7T1zqy`  
