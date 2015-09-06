@@ -11,7 +11,9 @@
 
 ## Getting player data
 1. Send the server the following request `getPlayers:`
-2. The server will send back a list of players in the following format `<username>:<level>:<public_key>` *example*  
+2. The server will send back a list of players split by newlines in the following format  
+`<username>:<level>:<public_key>`  
+*example*  
 `robodylan:5:92tlPWHz52`  
 `technocf:12:EVhkc4he3k`  
 `nozzregaming:2:536E7T1zqy`  
@@ -25,3 +27,9 @@
 
 ## Getting a MD5 Hash
 1.
+
+## API variables explained
+`<username>` : A personal name for a users public_key  
+`<private_key>` : Used privately between a client and the server for identification  
+`<public_key>` : Used publicly between clients for identification
+`<level>` : The current security level of the player and the length of there secret key   
