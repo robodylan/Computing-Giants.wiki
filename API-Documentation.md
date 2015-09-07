@@ -26,6 +26,7 @@
 
 ## Setting current opponent
 1. Send the server a request in the following format `attackPlayer:<key>:<opponents_key>` example `attackPlayer:V5jzcHMYu6:`
+2. Your attacks will now be targeted towards the player associated with that public key
 
 ## Getting a MD5 Hash
 1. Send the server a request in the following format `getOpponentsMD5:<key_guess>` example 
