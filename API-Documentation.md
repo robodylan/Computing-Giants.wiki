@@ -25,13 +25,14 @@
 3. This is used for checking updates on players  
 
 ## Setting current opponent
-1. Send the server a request in the following format `attackPlayer:<key>:<opponents_key>`
-
-## Checking a key
-1.
+1. Send the server a request in the following format `attackPlayer:<key>:<opponents_key>` example `attackPlayer:V5jzcHMYu6:`
 
 ## Getting a MD5 Hash
-1. Send the server a request in the following format `getOpponentsMD5:<key_guess>`
+1. Send the server a request in the following format `getOpponentsMD5:<key_guess>` example 
+
+## Checking a key
+1. Send the server a request in the following format `guessKey:<private_key>:<guess>` *example* `guessKey:V5jzcHMYu6:`
+2. If the key is correct the player you were attacking's level will decrease by 1 and your level will increase by 1  
 
 ## API variables explained
 `<username>` : A personal name for a users public_key  
@@ -39,3 +40,4 @@
 `<public_key>` : Used publicly between clients for identification  
 `<level>` : The current security level of the player and the length of there secret key   
 `<opponents_key>` : The public key of the player you want to attack  
+`<guess>`: A key that matches the players MD5 when hashed
